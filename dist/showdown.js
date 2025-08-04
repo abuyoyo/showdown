@@ -134,7 +134,7 @@ function getDefaultOpts (simple) {
       type: 'boolean'
     },
     backslashEscapesHTMLTags: {
-      defaultValue: false,
+      defaultValue: true,
       description: 'Support for HTML Tag escaping. ex: \<div>foo\</div>',
       type: 'boolean'
     },
@@ -5458,3 +5458,4 @@ if (typeof define === 'function' && define.amd) {
 }).call(this);
 
 //# sourceMappingURL=showdown.js.map
+
